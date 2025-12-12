@@ -15,7 +15,7 @@ This dashboard answers the questions people actually care about:
 - net profit = `income - c1 - c2`
 - discount columns are used only to estimate savings / explain GMT vs BTC (not subtracted again)
 
-## Referral CTA (embedded)
+## Referral
 - Referral code: `UWEMDDE`
 - Referral link: `https://gomining.com/?ref=UWEMDDE`
 
@@ -26,7 +26,4 @@ python -m venv .venv
 # macOS/Linux: source .venv/bin/activate
 pip install -r requirements.txt
 streamlit run app.py
-```
 
-## Deploy on Streamlit Community Cloud
-Push to GitHub and deploy with main file path `app.py`.
